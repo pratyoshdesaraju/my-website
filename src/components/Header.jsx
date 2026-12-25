@@ -1,3 +1,4 @@
+// src/components/Header.jsx
 import { Link, NavLink } from 'react-router-dom';
 import { FiMoon, FiSun } from 'react-icons/fi';
 import { HiOutlineSparkles, HiSparkles } from 'react-icons/hi2';
@@ -8,6 +9,7 @@ const NAV = [
   { to: '/work', label: 'Work' },
   { to: '/bio', label: 'Bio' },
   { to: '/contact', label: 'Contact' },
+  { to: '/eli', label: 'ELI' },
 ];
 
 export default function Header({ theme, onToggleTheme, particles, onToggleParticles }) {

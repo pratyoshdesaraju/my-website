@@ -1,3 +1,4 @@
+// src/App.jsx
 import { lazy, Suspense, useCallback, useEffect, useState } from 'react';
 import { HashRouter, Routes, Route, useLocation } from 'react-router-dom';
 import Header from './components/Header';
@@ -6,6 +7,7 @@ import Home from './pages/Home';
 import Work from './pages/Work';
 import Bio from './pages/Bio';
 import Contact from './pages/Contact';
+import Eli from './pages/Eli';
 import NotFound from './pages/NotFound';
 import FLAGS from './featureFlags';
 
@@ -13,7 +15,7 @@ import FLAGS from './featureFlags';
 const ParticlesBg = lazy(() => import('./components/ParticlesBg'));
 
 const BASE_TITLE = 'Pratyosh Desaraju';
-const PAGE_TITLES = { '/work': 'Work', '/bio': 'Bio', '/contact': 'Contact' };
+const PAGE_TITLES = { '/work': 'Work', '/bio': 'Bio', '/contact': 'Contact', '/eli': 'ELI' };
 
 const getInitialTheme = () =>
   document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
@@ -99,6 +101,7 @@ export default function App() {
             <Route path="/work" element={<Work />} />
             <Route path="/bio" element={<Bio />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/eli" element={<Eli />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </main>
